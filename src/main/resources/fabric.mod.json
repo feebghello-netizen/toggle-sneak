@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "feesneak",
+  "version": "1.2.0",
+  "name": "FeeSneak",
+  "description": "Tap either Shift to toggle sneak. It stays on while menus are open.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fee.feesneak.FeeSneak"
+    ]
+  },
+  "mixins": [
+    "feesneak.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/feesneak/icon.png"
+}
